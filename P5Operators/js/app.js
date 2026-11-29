@@ -51,3 +51,9 @@ const weight = 70;
 const height = 1.82;
 const bmi = weight / (height * height);
 console.log(bmi);
+
+// 4. Hypotenuse of a right triangle ((a² + b²) ** 0.5)
+const sideA = 3;
+const sideB = 4;
+const hypotenuse = (sideA ** 2 + sideB ** 2) ** 0.5;
+console.log(hypotenuse); // 5
