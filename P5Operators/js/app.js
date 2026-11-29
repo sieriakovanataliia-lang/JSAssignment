@@ -35,3 +35,8 @@ let remDividend = 11;
 let remDivisor = 4;
 remDividend %= remDivisor;
 console.log(remDividend);
+
+// 1. Area of a circle (P * r * r)
+const radius = 2;
+const circleArea = 3.14159 * radius * radius;
+console.log(circleArea); // 12.56636
