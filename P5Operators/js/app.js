@@ -12,3 +12,8 @@ console.log(seconds);
 const input=11;
 const divider=4;
 console.log(input/divider);
+
+//modulo%
+const input2 = 11;
+const divider2 = 4;
+console.log(input2 % divider2);
