@@ -40,3 +40,8 @@ console.log(remDividend);
 const radius = 2;
 const circleArea = 3.14159 * radius * radius;
 console.log(circleArea); // 12.56636
+
+// 2. Negation
+const number = 11;
+const negatedNumber = -number;
+console.log(negatedNumber); // -11
