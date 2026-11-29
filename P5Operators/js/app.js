@@ -56,4 +56,10 @@ console.log(bmi);
 const sideA = 3;
 const sideB = 4;
 const hypotenuse = (sideA ** 2 + sideB ** 2) ** 0.5;
-console.log(hypotenuse); // 5
+console.log(hypotenuse);
+
+// 5. Seconds to minutes and remaining seconds
+const totalSeconds = 111;
+const remainingSeconds = totalSeconds % 60;
+const minute = (totalSeconds - remainingSeconds) / 60;
+console.log(minute  + "min" + remainingSeconds+ "sec" );
