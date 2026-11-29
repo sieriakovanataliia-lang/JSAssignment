@@ -45,3 +45,9 @@ console.log(circleArea); // 12.56636
 const number = 11;
 const negatedNumber = -number;
 console.log(negatedNumber); // -11
+
+// 3. BMI calculation (weight / (height * height))
+const weight = 70;
+const height = 1.82;
+const bmi = weight / (height * height);
+console.log(bmi);
