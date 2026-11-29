@@ -7,3 +7,8 @@ console.log(ms);
 const minutes=3;
 const seconds=minutes * 60;
 console.log(seconds);
+
+//division
+const input=11;
+const divider=4;
+console.log(input/divider);
