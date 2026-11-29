@@ -62,4 +62,4 @@ console.log(hypotenuse);
 const totalSeconds = 111;
 const remainingSeconds = totalSeconds % 60;
 const minute = (totalSeconds - remainingSeconds) / 60;
-console.log(minute  + "min" + remainingSeconds+ "sec" );
+console.log(minute  + "min and " + remainingSeconds+ "sec" );
