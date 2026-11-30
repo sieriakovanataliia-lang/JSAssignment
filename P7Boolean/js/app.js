@@ -13,3 +13,15 @@ let isAdult= age > maxTeenagerAge;
 console.log("is a Child: " +isChild);
 console.log("is a Teenager: " +isTeenager);
 console.log("is a Adult: " +isAdult );
+
+
+
+
+
+let correctPassword=false;
+if (correctPassword){ //scope starts
+  console.log("correct!");
+  console.log("welcome!");
+} // Scope ends
+console.log("check your password");
+
