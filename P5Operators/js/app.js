@@ -27,9 +27,7 @@ dividend /= divisor;
 console.log(dividend);
 
 //modulo%
-const input2 = 11;
-const divider2 = 4;
-console.log(input2 % divider2);
+console.log(input % divider);
 //or
 let remDividend = 11;
 let remDivisor = 4;
