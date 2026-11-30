@@ -61,3 +61,9 @@ const totalSeconds = 111;
 const remainingSeconds = totalSeconds % 60;
 const minute = (totalSeconds - remainingSeconds) / 60;
 console.log(minute  + "min and " + remainingSeconds+ "sec" );
+
+// && and
+let boots=true;
+let coat= false;
+let canGoOutside=boots&&coat ;
+console.log(canGoOutside);
