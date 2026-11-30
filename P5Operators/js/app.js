@@ -47,7 +47,7 @@ console.log(negatedNumber); // -11
 // 3. BMI calculation (weight / (height * height))
 const weight = 70;
 const height = 1.82;
-const bmi = weight / (height * height);
+const bmi = weight / (height **2);
 console.log(bmi);
 
 // 4. Hypotenuse of a right triangle ((a² + b²) ** 0.5)
