@@ -67,3 +67,18 @@ let boots=true;
 let coat= false;
 let canGoOutside=boots&&coat ;
 console.log(canGoOutside);
+
+let isGreater=10>9
+console.log(isGreater);//true
+
+let isEqual=10==10
+console.log(isEqual);//false
+
+let isNotEqual=10!==9
+console.log(isNotEqual);//true
+
+let isLess=10<9;
+console.log(isLess);
+
+let isGreaterOrEqual=10>=10;
+console.log(isGreaterOrEqual);
