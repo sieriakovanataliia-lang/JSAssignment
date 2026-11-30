@@ -36,7 +36,7 @@ console.log(remDividend);
 
 // 1. Area of a circle (P * r * r)
 const radius = 2;
-const circleArea = 3.14159 * radius * radius;
+const circleArea = Math.PI * radius **2;
 console.log(circleArea); // 12.56636
 
 // 2. Negation
