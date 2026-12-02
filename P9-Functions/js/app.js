@@ -1,11 +1,15 @@
 //Program
 walk3Steps();
+
 turnAround();
 walk3Steps();
+
 turnLeft();
 walk3Steps();
+
 turnLeft();
 moveForward();
+
 turnAround();
 moveForward();
 
