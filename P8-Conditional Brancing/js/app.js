@@ -34,8 +34,8 @@ else  {
 }
 //Odd or even
 if (favouriteNumber % 2 ===0){
-  console.log(favouriteNumber + " is even");
+  console.log("Favourite number "+ favouriteNumber + " is even");
 }
 else  {
-  console.log(favouriteNumber + " is odd");
+  console.log("Favourite number "+ favouriteNumber + " is odd");
 }
