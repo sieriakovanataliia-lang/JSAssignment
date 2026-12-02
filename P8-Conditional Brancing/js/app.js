@@ -1,18 +1,20 @@
 // Variables
-let birthYear=2005
+let birthYear=2009
 let favouriteNumber=21;
 const currentYear=2026
 const age= currentYear - birthYear;
+let maxChildAge =10; // 0 till 10 - child
+let maxTeenagerAge =17;// 11-17 - teenager
 console.log("Person is "+ age);
 
-// Check child or teenager or adult
+// Check child / teenager / adult
 if (age<0){
-  console.log("Havent been born!");
-} else if (age<=10) {
+  console.log("Not born yet!");
+} else if (age<=maxChildAge) {
   console.log("Child");
-} else if (age<=17) {
+} else if (age<=maxTeenagerAge) {
   console.log("Teenager");
-} else {
+} else { // 18+ adult
   console.log("Adult ");
 }
 // Compare favourite number to age
