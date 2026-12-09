@@ -6,6 +6,7 @@ text.style.color= 'purple';
 const button0= document.getElementById('button0');
 //variable
 let score=999000
+const textInput = document.getElementById("textInput");
 
 // Increase by
 function increaseBy(inputNumber){
@@ -20,4 +21,12 @@ button0.addEventListener('click', function(){
   increaseBy(1);
   updateScore();
 });
-
+  // Reaction on the input number
+textInput.addEventListener("focusout", () => {
+  console.log("Hey!");
+  console.log(checkInput(textInput.value));
+});
+//Length check
+function checkInput(personnumer) {
+  return personnumer.length === 10 || personnumer.length === 12;
+}
