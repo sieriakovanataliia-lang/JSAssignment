@@ -1,27 +1,47 @@
-//linked text id
+//linked  id
 const text= document.getElementById('text');
-text.innerHTML='Nataliia';
-text.style.color= 'purple';
-//linked button id
 const button0= document.getElementById('button0');
-//variable
-let score=999000
+const button1= document.getElementById('button1');
 const textInput = document.getElementById("textInput");
 const warning=document.getElementById('warning');
-// Increase by
+
+//Variables
+let score=999000
+let entires=[];
+
+// Styling
+text.innerHTML='Nataliia';
+text.style.color= 'purple';
+
+// Functions
 function increaseBy(inputNumber){
-  score = score + inputNumber;
+  score = score + inputNumber;// Increase by
 }
-// Update score
 function updateScore() {
-  text.innerHTML = score;
+  text.innerHTML = score;// Update score
 }
-// Reaction on the click
+function checkInput(personnumer) {
+  return personnumer.length === 10 || personnumer.length === 12;//Length check
+};
+
+function storeInput(){
+  entires.push(textInput.value);//store value
+}
+function showInput(){
+  entires.forEach((entry) => {
+    console.log(entry);
+  })
+}
+// Reaction on the button click
 button0.addEventListener('click', function(){
   increaseBy(1);
   updateScore();
 });
-  // Reaction on the input number, warning
+button1.addEventListener('click', function(){
+storeInput();
+showInput();
+});
+// Reaction on the input number, warning
 textInput.addEventListener("focusout", () => {
     console.log(checkInput(textInput.value));
     if(!checkInput(textInput.value)){
@@ -30,7 +50,3 @@ textInput.addEventListener("focusout", () => {
       warning.innerText = 'Correct!';
     }
 });
-//Length check
-function checkInput(personnumer) {
-  return personnumer.length === 10 || personnumer.length === 12;
-}
