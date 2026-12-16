@@ -21,7 +21,7 @@ fetch("https://catfact.ninja/fact")
   .then(data => console.log(data.fact));
 
 let myName = "Nataliia";
-let endpointURL='https://webhook.site/5d50764b-8515-4b0e-9900-3848a385e44c';
+let endpointURL='https://hooks.zapier.com/hooks/catch/8338993/ujs9jj9/';
 fetch(endpointURL,
   {
     method: "POST",
@@ -30,7 +30,15 @@ fetch(endpointURL,
     },
     body: JSON.stringify({
       name: myName,
+      score: 100,
     })
   })
   .then(response => response.text())
   .then(data => console.log(data));
+
+async function getScoreBoard() {
+  let response = await fetch("https://script.google.com/macros/s/AKfycbys5aEPMvNCutyhNYYCcQcCjzsi2UtqNspmKyCH-AicJxJbCJMrAoT0LUaYaXhTWA8n/exec");
+  let data = await response.json();
+  console.log(data);
+}
+getScoreBoard();
